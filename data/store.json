@@ -1,0 +1,563 @@
+{
+  "settings": {
+    "shopName": "CHEATA SHOP",
+    "shopNameKm": "CHEATA SHOP",
+    "taglineEn": "Thoughtfully curated everyday essentials delivered across Cambodia.",
+    "taglineKm": "ទំនិញគុណភាពសម្រាប់ជីវិតប្រចាំថ្ងៃ ដឹកជញ្ជូនទូទាំងប្រទេសកម្ពុជា។",
+    "logoText": "CHEATA SHOP",
+    "logoUrl": "",
+    "primaryColor": "#FF6B00",
+    "secondaryColor": "#111827",
+    "backgroundColor": "#F8FAFC",
+    "exchangeRateKHR": 4100,
+    "phone": "+855 12 889 900",
+    "email": "hello@cheatashop.com.kh",
+    "addressEn": "No. 42, Street 271, Toul Tom Poung, Phnom Penh, Cambodia",
+    "addressKm": "ផ្ទះលេខ ៤២ ផ្លូវ ២៧១ សង្កាត់ទួលទំពូង រាជធានីភ្នំពេញ កម្ពុជា",
+    "telegramUrl": "https://t.me/cheatashop_kh",
+    "facebookUrl": "https://facebook.com/cheatashopkh",
+    "announcementEn": "Free delivery across Cambodia on orders over $75 · Cash on Delivery & KHQR accepted",
+    "announcementKm": "ដឹកជញ្ជូនឥតគិតថ្លៃទូទាំងកម្ពុជាសម្រាប់ការបញ្ជាទិញលើស $75 · ទទួលទូទាត់ COD និង KHQR",
+    "shippingPhnomPenh": 1.5,
+    "shippingProvince": 2.5,
+    "freeShippingThreshold": 75,
+    "khqrBankName": "ABA Bank (KHQR)",
+    "khqrAccountName": "CHEATA SHOP CO., LTD",
+    "khqrAccountNumber": "000 123 456",
+    "hoursEn": "Daily, 8:00 AM – 8:00 PM (ICT)",
+    "hoursKm": "រៀងរាល់ថ្ងៃ ម៉ោង ៨:០០ ព្រឹក – ៨:០០ យប់"
+  },
+  "categories": [
+    {
+      "id": "cat-audio",
+      "slug": "electronics-audio",
+      "nameEn": "Electronics & Audio",
+      "nameKm": "អេឡិចត្រូនិក និងសំឡេង",
+      "descriptionEn": "Wireless headphones, wearables, and desk gear.",
+      "descriptionKm": "កាសឥតខ្សែ នាឡិកាឆ្លាតវៃ និងឧបករណ៍ប្រើប្រាស់ប្រចាំថ្ងៃ។",
+      "iconKey": "headphones",
+      "sortOrder": 1
+    },
+    {
+      "id": "cat-skincare",
+      "slug": "beauty-skincare",
+      "nameEn": "Beauty & Skincare",
+      "nameKm": "សម្រស់ និងថែរក្សាស្បែក",
+      "descriptionEn": "Botanical serums and daily hydration essentials.",
+      "descriptionKm": "សេរ៉ូមធម្មជាតិ និងផលិតផលថែរក្សាស្បែកប្រចាំថ្ងៃ។",
+      "iconKey": "droplet",
+      "sortOrder": 2
+    },
+    {
+      "id": "cat-bags",
+      "slug": "bags-travel",
+      "nameEn": "Bags & Travel",
+      "nameKm": "កាបូប និងការធ្វើដំណើរ",
+      "descriptionEn": "Commuter backpacks and durable everyday totes.",
+      "descriptionKm": "កាតាបស្ពាយ និងកាបូបធ្វើដំណើរធន់មាំ។",
+      "iconKey": "briefcase",
+      "sortOrder": 3
+    },
+    {
+      "id": "cat-home",
+      "slug": "home-kitchen",
+      "nameEn": "Home & Kitchen",
+      "nameKm": "ផ្ទះបាយ និងរបស់ប្រើក្នុងផ្ទះ",
+      "descriptionEn": "Minimalist drinkware, lamps, and coffee tools.",
+      "descriptionKm": "កែវទឹក ចង្កៀង និងសម្ភារៈឆុងកាហ្វេទំនើប។",
+      "iconKey": "coffee",
+      "sortOrder": 4
+    },
+    {
+      "id": "cat-accessories",
+      "slug": "accessories",
+      "nameEn": "Accessories",
+      "nameKm": "គ្រឿងតុបតែង និងកាបូបលុយ",
+      "descriptionEn": "Wallets, organizers, and refined personal gear.",
+      "descriptionKm": "កាបូបលុយ និងសម្ភារៈផ្ទាល់ខ្លួនគុណភាពខ្ពស់។",
+      "iconKey": "watch",
+      "sortOrder": 5
+    }
+  ],
+  "products": [
+    {
+      "id": "prd-01",
+      "sku": "TH-AUD-101",
+      "slug": "aura-wireless-headphones",
+      "nameEn": "Aura Wireless Over-Ear Headphones",
+      "nameKm": "កាសឥតខ្សែ Aura Wireless",
+      "descriptionEn": "Matte charcoal acoustic headphones with brushed aluminum hinges, active noise reduction, and 38-hour battery life tailored for commutes and studio work.",
+      "descriptionKm": "កាសឥតខ្សែពណ៌ខ្មៅគ្រើម រចនាឡើងជាមួយអាលុយមីញ៉ូមរឹងមាំ មុខងារកាត់បន្ថយសំឡេងរំខាន និងថ្មកាន់បាន ៣៨ ម៉ោង សម្រាប់ការងារ និងការធ្វើដំណើរ។",
+      "categoryId": "cat-audio",
+      "priceUSD": 89,
+      "compareAtPriceUSD": 119,
+      "stock": 24,
+      "lowStockThreshold": 6,
+      "imageUrl": "/src/assets/images/prod_headphones_matte_1798361752992.jpg",
+      "gallery": [
+        "/src/assets/images/prod_headphones_matte_1798361752992.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Matte Charcoal",
+          "colorHex": "#27272A"
+        },
+        {
+          "id": "v2",
+          "label": "Warm Silver",
+          "colorHex": "#CBD5E1"
+        }
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isSpecialOffer": true,
+      "active": true,
+      "soldCount": 84,
+      "rating": 4.9,
+      "reviewCount": 42,
+      "createdAt": "2026-12-15T09:02:47.274Z",
+      "updatedAt": "2026-12-26T09:02:47.274Z"
+    },
+    {
+      "id": "prd-02",
+      "sku": "TH-WTC-204",
+      "slug": "nord-minimal-smartwatch",
+      "nameEn": "Nord Minimal Titanium Smartwatch",
+      "nameKm": "នាឡិកាឆ្លាតវៃ Nord Titanium",
+      "descriptionEn": "Featherlight matte titanium case with breathable woven strap, sapphire glass, health tracking, Khmer & English notification support, and 7-day battery.",
+      "descriptionKm": "តួទីតាញ៉ូមទម្ងន់ស្រាល ខ្សែកំណាត់ខ្យល់ចេញចូលល្អ កញ្ចក់ធន់ឆ្កូត តាមដានសុខភាព គាំទ្រសារភាសាខ្មែរ និងអង់គ្លេស និងថ្មកាន់បាន ៧ ថ្ងៃ។",
+      "categoryId": "cat-audio",
+      "priceUSD": 129,
+      "compareAtPriceUSD": 155,
+      "stock": 18,
+      "lowStockThreshold": 5,
+      "imageUrl": "/src/assets/images/prod_smartwatch_minimal_1798361753164.jpg",
+      "gallery": [
+        "/src/assets/images/prod_smartwatch_minimal_1798361753164.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Obsidian 44mm",
+          "colorHex": "#18181B"
+        },
+        {
+          "id": "v2",
+          "label": "Graphite 40mm",
+          "colorHex": "#475569"
+        }
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isSpecialOffer": true,
+      "active": true,
+      "soldCount": 61,
+      "rating": 4.8,
+      "reviewCount": 31,
+      "createdAt": "2026-12-18T09:02:47.274Z",
+      "updatedAt": "2026-12-26T09:02:47.274Z"
+    },
+    {
+      "id": "prd-03",
+      "sku": "TH-SKN-302",
+      "slug": "botanical-hydra-serum-set",
+      "nameEn": "Botanical Hydra Serum & Cream Set",
+      "nameKm": "ឈុតសេរ៉ូម និងក្រែមផ្តល់សំណើមធម្មជាតិ",
+      "descriptionEn": "Gentle daily hydration duo formulated for tropical climates. Lightweight amber glass vitamin serum paired with a soothing ceramic-jar barrier cream.",
+      "descriptionKm": "ឈុតថែរក្សាស្បែកប្រចាំថ្ងៃ ស័ក្តិសមសម្រាប់អាកាសធាតុកម្ពុជា។ សេរ៉ូមវីតាមីនស្រាលស្រួលជ្រាប រួមជាមួយក្រែមផ្តល់សំណើមជួយថែរក្សាស្បែកឱ្យទន់រលោង។",
+      "categoryId": "cat-skincare",
+      "priceUSD": 38,
+      "compareAtPriceUSD": 46,
+      "stock": 36,
+      "lowStockThreshold": 8,
+      "imageUrl": "/src/assets/images/prod_skincare_serum_1798361759141.jpg",
+      "gallery": [
+        "/src/assets/images/prod_skincare_serum_1798361759141.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Full Set (30ml + 50g)"
+        },
+        {
+          "id": "v2",
+          "label": "Travel Duo (15ml + 25g)"
+        }
+      ],
+      "featured": true,
+      "isNewArrival": false,
+      "isSpecialOffer": true,
+      "active": true,
+      "soldCount": 118,
+      "rating": 4.9,
+      "reviewCount": 59,
+      "createdAt": "2026-12-07T09:02:47.274Z",
+      "updatedAt": "2026-12-25T09:02:47.274Z"
+    },
+    {
+      "id": "prd-04",
+      "sku": "TH-BAG-405",
+      "slug": "metro-waxed-canvas-backpack",
+      "nameEn": "Metro Waxed Canvas Backpack",
+      "nameKm": "កាតាបស្ពាយ Metro Canvas ធន់ទឹក",
+      "descriptionEn": "Structured weather-resistant charcoal canvas commuter pack with padded 16-inch laptop sleeve, full-grain leather zipper pulls, and ergonomic shoulder straps.",
+      "descriptionKm": "កាតាបស្ពាយក្រណាត់ក្រាស់ធន់ទឹក មានថតការពារកុំព្យូទ័រយួរដៃ ១៦ អ៊ីញ រចនាបែបទំនើប ស្រាល និងផាសុកភាពសម្រាប់ការធ្វើដំណើរ។",
+      "categoryId": "cat-bags",
+      "priceUSD": 64,
+      "compareAtPriceUSD": null,
+      "stock": 15,
+      "lowStockThreshold": 5,
+      "imageUrl": "/src/assets/images/prod_canvas_backpack_1798361770517.jpg",
+      "gallery": [
+        "/src/assets/images/prod_canvas_backpack_1798361770517.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Charcoal 18L",
+          "colorHex": "#334155"
+        },
+        {
+          "id": "v2",
+          "label": "Slate Gray 22L",
+          "colorHex": "#64748B"
+        }
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isSpecialOffer": false,
+      "active": true,
+      "soldCount": 47,
+      "rating": 4.8,
+      "reviewCount": 24,
+      "createdAt": "2026-12-21T09:02:47.274Z",
+      "updatedAt": "2026-12-26T09:02:47.274Z"
+    },
+    {
+      "id": "prd-05",
+      "sku": "TH-KTC-501",
+      "slug": "atelier-pour-over-coffee-set",
+      "nameEn": "Atelier Kettle & Insulated Tumbler Set",
+      "nameKm": "ឈុតកំសៀវឆុងកាហ្វេ និងកែវរក្សាកម្ដៅ",
+      "descriptionEn": "Precision brushed-steel gooseneck kettle with walnut handle paired with a double-wall matte black ceramic-lined tumbler that keeps coffee hot for 6 hours.",
+      "descriptionKm": "កំសៀវដែកអ៊ីណុកដៃកាន់ឈើសម្រាប់ឆុងកាហ្វេ រួមជាមួយកែវរក្សាកម្ដៅពីរជាន់ពណ៌ខ្មៅ អាចរក្សាកម្ដៅបានរហូតដល់ ៦ ម៉ោង។",
+      "categoryId": "cat-home",
+      "priceUSD": 52,
+      "compareAtPriceUSD": 68,
+      "stock": 22,
+      "lowStockThreshold": 6,
+      "imageUrl": "/src/assets/images/prod_espresso_tumbler_1798361764562.jpg",
+      "gallery": [
+        "/src/assets/images/prod_espresso_tumbler_1798361764562.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Kettle + Tumbler Set"
+        },
+        {
+          "id": "v2",
+          "label": "Tumbler Only (350ml)"
+        }
+      ],
+      "featured": true,
+      "isNewArrival": false,
+      "isSpecialOffer": true,
+      "active": true,
+      "soldCount": 73,
+      "rating": 4.9,
+      "reviewCount": 38,
+      "createdAt": "2026-12-12T09:02:47.274Z",
+      "updatedAt": "2026-12-25T09:02:47.274Z"
+    },
+    {
+      "id": "prd-06",
+      "sku": "TH-HOM-608",
+      "slug": "halo-desk-architect-lamp",
+      "nameEn": "Halo Dimmable LED Desk Lamp",
+      "nameKm": "ចង្កៀងលើតុ LED Halo ប្ដូរពន្លឺបាន",
+      "descriptionEn": "Eye-comfort architectural desk lamp with warm-to-daylight stepless dimming, anodized aluminum arm, and integrated USB-C phone charging port.",
+      "descriptionKm": "ចង្កៀងលើតុការពារភ្នែក អាចសារ៉េកម្រិតពន្លឺបាន ដងអាលុយមីញ៉ូមរឹងមាំ និងមានរន្ធសាកថ្ម USB-C សម្រាប់ទូរស័ព្ទ។",
+      "categoryId": "cat-home",
+      "priceUSD": 42,
+      "compareAtPriceUSD": null,
+      "stock": 4,
+      "lowStockThreshold": 5,
+      "imageUrl": "",
+      "illustrationKey": "lamp",
+      "gallery": [],
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Matte Black",
+          "colorHex": "#111827"
+        },
+        {
+          "id": "v2",
+          "label": "Stone White",
+          "colorHex": "#E2E8F0"
+        }
+      ],
+      "featured": true,
+      "isNewArrival": true,
+      "isSpecialOffer": false,
+      "active": true,
+      "soldCount": 39,
+      "rating": 4.7,
+      "reviewCount": 19,
+      "createdAt": "2026-12-23T09:02:47.274Z",
+      "updatedAt": "2026-12-26T09:02:47.274Z"
+    },
+    {
+      "id": "prd-07",
+      "sku": "TH-ACC-702",
+      "slug": "slim-rfid-leather-wallet",
+      "nameEn": "Slim RFID Full-Grain Wallet",
+      "nameKm": "កាបូបលុយស្បែកស្តើង RFID",
+      "descriptionEn": "Pocket-slim stitched wallet crafted to hold 8 cards, USD & KHR bills neatly flat, with built-in RFID shielding.",
+      "descriptionKm": "កាបូបលុយស្បែកស្តើងស្អាត អាចដាក់កាតបាន ៨ សន្លឹក និងក្រដាសប្រាក់ដុល្លារ ឬរៀលបានយ៉ាងមានរបៀប ជាមួយស្រទាប់ការពារ RFID។",
+      "categoryId": "cat-accessories",
+      "priceUSD": 24,
+      "compareAtPriceUSD": 30,
+      "stock": 41,
+      "lowStockThreshold": 10,
+      "imageUrl": "",
+      "illustrationKey": "wallet",
+      "gallery": [],
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Espresso Brown",
+          "colorHex": "#451A03"
+        },
+        {
+          "id": "v2",
+          "label": "Classic Black",
+          "colorHex": "#0F172A"
+        }
+      ],
+      "featured": false,
+      "isNewArrival": false,
+      "isSpecialOffer": true,
+      "active": true,
+      "soldCount": 95,
+      "rating": 4.8,
+      "reviewCount": 44,
+      "createdAt": "2026-12-02T09:02:47.274Z",
+      "updatedAt": "2026-12-24T09:02:47.274Z"
+    },
+    {
+      "id": "prd-08",
+      "sku": "TH-AUD-115",
+      "slug": "pulse-compact-speaker",
+      "nameEn": "Pulse Compact Bluetooth Speaker",
+      "nameKm": "បាស់ប៊្លូធូស Pulse តូចស្រាល",
+      "descriptionEn": "Room-filling warm acoustic audio wrapped in woven acoustic fabric. IPX5 splash-resistant for weekend trips to Kampot or Kep.",
+      "descriptionKm": "ឧបករណ៍បំពងសំឡេងតូចស្រាល សំឡេងច្បាស់ធ្ងន់ល្អ ធន់ទឹកសាច IPX5 ងាយស្រួលយកតាមខ្លួនពេលទៅកម្សាន្ត។",
+      "categoryId": "cat-audio",
+      "priceUSD": 48,
+      "compareAtPriceUSD": null,
+      "stock": 3,
+      "lowStockThreshold": 5,
+      "imageUrl": "",
+      "illustrationKey": "speaker",
+      "gallery": [],
+      "variants": [
+        {
+          "id": "v1",
+          "label": "Sandstone",
+          "colorHex": "#D6D3D1"
+        },
+        {
+          "id": "v2",
+          "label": "Charcoal",
+          "colorHex": "#27272A"
+        }
+      ],
+      "featured": false,
+      "isNewArrival": true,
+      "isSpecialOffer": false,
+      "active": true,
+      "soldCount": 52,
+      "rating": 4.8,
+      "reviewCount": 27,
+      "createdAt": "2026-12-22T09:02:47.274Z",
+      "updatedAt": "2026-12-26T09:02:47.274Z"
+    }
+  ],
+  "users": [],
+  "orders": [
+    {
+      "id": "ord-seed-1",
+      "orderNumber": "TH-20261224-1001",
+      "userId": null,
+      "customerName": "Sokha Chan",
+      "customerPhone": "012 456 789",
+      "customerEmail": "sokha@example.com",
+      "province": "Phnom Penh",
+      "address": "No. 28, Street 310, Boeung Keng Kang 1",
+      "notes": "Call before delivery",
+      "paymentMethod": "khqr",
+      "paymentStatus": "paid",
+      "status": "delivered",
+      "items": [
+        {
+          "productId": "prd-01",
+          "sku": "TH-AUD-101",
+          "nameEn": "Aura Wireless Over-Ear Headphones",
+          "nameKm": "កាសឥតខ្សែ Aura Wireless",
+          "imageUrl": "/src/assets/images/prod_headphones_matte_1798361752992.jpg",
+          "variantLabel": "Matte Charcoal",
+          "unitPriceUSD": 89,
+          "quantity": 1,
+          "lineTotalUSD": 89
+        },
+        {
+          "productId": "prd-03",
+          "sku": "TH-SKN-302",
+          "nameEn": "Botanical Hydra Serum & Cream Set",
+          "nameKm": "ឈុតសេរ៉ូម និងក្រែមផ្តល់សំណើមធម្មជាតិ",
+          "imageUrl": "/src/assets/images/prod_skincare_serum_1798361759141.jpg",
+          "variantLabel": "Full Set (30ml + 50g)",
+          "unitPriceUSD": 38,
+          "quantity": 1,
+          "lineTotalUSD": 38
+        }
+      ],
+      "subtotalUSD": 127,
+      "shippingUSD": 0,
+      "totalUSD": 127,
+      "exchangeRateKHR": 4100,
+      "totalKHR": 520700,
+      "createdAt": "2026-12-22T09:02:47.274Z",
+      "updatedAt": "2026-12-24T09:02:47.274Z"
+    },
+    {
+      "id": "ord-seed-2",
+      "orderNumber": "TH-20261225-1002",
+      "userId": null,
+      "customerName": "Dara Pich",
+      "customerPhone": "096 812 340",
+      "customerEmail": "dara@example.com",
+      "province": "Siem Reap",
+      "address": "Wat Bo Road, Sala Kamreuk",
+      "notes": "Send via Virak Buntham",
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "paid",
+      "status": "delivered",
+      "items": [
+        {
+          "productId": "prd-02",
+          "sku": "TH-WTC-204",
+          "nameEn": "Nord Minimal Titanium Smartwatch",
+          "nameKm": "នាឡិកាឆ្លាតវៃ Nord Titanium",
+          "imageUrl": "/src/assets/images/prod_smartwatch_minimal_1798361753164.jpg",
+          "variantLabel": "Obsidian 44mm",
+          "unitPriceUSD": 129,
+          "quantity": 1,
+          "lineTotalUSD": 129
+        }
+      ],
+      "subtotalUSD": 129,
+      "shippingUSD": 0,
+      "totalUSD": 129,
+      "exchangeRateKHR": 4100,
+      "totalKHR": 528900,
+      "createdAt": "2026-12-24T09:02:47.274Z",
+      "updatedAt": "2026-12-26T09:02:47.274Z"
+    },
+    {
+      "id": "ord-seed-3",
+      "orderNumber": "TH-20261226-1003",
+      "userId": null,
+      "customerName": "Sreymom Keo",
+      "customerPhone": "077 230 911",
+      "customerEmail": "sreymom@example.com",
+      "province": "Phnom Penh",
+      "address": "No. 14, Street 2004, Sen Sok",
+      "notes": "",
+      "paymentMethod": "cod",
+      "paymentStatus": "unpaid",
+      "status": "shipping",
+      "items": [
+        {
+          "productId": "prd-05",
+          "sku": "TH-KTC-501",
+          "nameEn": "Atelier Kettle & Insulated Tumbler Set",
+          "nameKm": "ឈុតកំសៀវឆុងកាហ្វេ និងកែវរក្សាកម្ដៅ",
+          "imageUrl": "/src/assets/images/prod_espresso_tumbler_1798361764562.jpg",
+          "variantLabel": "Kettle + Tumbler Set",
+          "unitPriceUSD": 52,
+          "quantity": 1,
+          "lineTotalUSD": 52
+        },
+        {
+          "productId": "prd-07",
+          "sku": "TH-ACC-702",
+          "nameEn": "Slim RFID Full-Grain Wallet",
+          "nameKm": "កាបូបលុយស្បែកស្តើង RFID",
+          "imageUrl": "",
+          "illustrationKey": "wallet",
+          "variantLabel": "Espresso Brown",
+          "unitPriceUSD": 24,
+          "quantity": 1,
+          "lineTotalUSD": 24
+        }
+      ],
+      "subtotalUSD": 76,
+      "shippingUSD": 0,
+      "totalUSD": 76,
+      "exchangeRateKHR": 4100,
+      "totalKHR": 311600,
+      "createdAt": "2026-12-25T09:02:47.274Z",
+      "updatedAt": "2026-12-26T09:02:47.274Z"
+    },
+    {
+      "id": "ord-seed-4",
+      "orderNumber": "TH-20261227-1004",
+      "userId": null,
+      "customerName": "Vannak Heng",
+      "customerPhone": "015 998 402",
+      "customerEmail": "vannak@example.com",
+      "province": "Battambang",
+      "address": "Road 3, Svay Por",
+      "notes": "Afternoon delivery preferred",
+      "paymentMethod": "khqr",
+      "paymentStatus": "pending_verification",
+      "status": "pending",
+      "items": [
+        {
+          "productId": "prd-04",
+          "sku": "TH-BAG-405",
+          "nameEn": "Metro Waxed Canvas Backpack",
+          "nameKm": "កាតាបស្ពាយ Metro Canvas ធន់ទឹក",
+          "imageUrl": "/src/assets/images/prod_canvas_backpack_1798361770517.jpg",
+          "variantLabel": "Charcoal 18L",
+          "unitPriceUSD": 64,
+          "quantity": 1,
+          "lineTotalUSD": 64
+        }
+      ],
+      "subtotalUSD": 64,
+      "shippingUSD": 2.5,
+      "totalUSD": 66.5,
+      "exchangeRateKHR": 4100,
+      "totalKHR": 272650,
+      "createdAt": "2026-12-27T09:02:47.274Z",
+      "updatedAt": "2026-12-27T09:02:47.274Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "name": "Bopha Meas",
+      "phone": "011 554 210",
+      "email": "bopha@example.com",
+      "subject": "Province Delivery Time",
+      "message": "How long does shipping take to Kampot by Virak Buntham?",
+      "status": "new",
+      "createdAt": "2026-12-26T09:02:47.274Z"
+    }
+  ]
+}

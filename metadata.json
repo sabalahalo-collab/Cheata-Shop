@@ -1,0 +1,6 @@
+{
+  "name": "THEA SHOP",
+  "description": "Modern bilingual Khmer & English online shopping storefront for Cambodia with USD/KHR currency switching, cart, checkout, order tracking, and full admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
